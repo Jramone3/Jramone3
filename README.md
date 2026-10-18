@@ -13,6 +13,12 @@ Welcome. I am a security auditor focused on **autonomous system resilience** and
 - 🔍 **Focus:** Vulnerability Analysis, Deserialization Patterns, Autonomous System Resilience.
 - 🛡️ **Stack:** Security Architecture, Autonomous Systems, Linux, MongoDB.
 
+### 🧠 Verificación Cognitiva & Analítica
+
+- **Evaluación Cognitiva General (myIQ):** **125 IQ** (Rango Superior / Percentil Top 5% Global)
+  - **Punto Fuerte:** Razonamiento Fluido (*73/100*) – Resolución de problemas complejos, lógica abstracta y análisis de resiliencia bajo presión.
+  - **Credencial Oficial Verificada:** ID `5516 6521` | [Verificar Certificado](https://myiq.com/certificate/verify?i=eyJlbWFpbCI6ImpyYW1vbnJpdmFzZ0Bwcm90b24ubWUiLCJ1c2VybmFtZSI6Ikplc3VzIFJhbW9uIFJpdmFzIEdhcmNpYSIsImlxX3Njb3JlIjoiMTI1IiwiZnVubmVsIjoibXlpcSIsImNlcnRpZmljYXRlX2lkIjoiNTUxNiA2NTIxIn0%3D)
+
 ### 🚀 Audit & Verification
 I don't trust the hype. My work is verifiable.
 
