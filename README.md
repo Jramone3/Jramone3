@@ -9,7 +9,7 @@ Auditor de seguridad e investigador enfocado en **resiliencia de sistemas autón
 
 - ⏱️ **Experiencia acumulada:** Más de 8,000 horas en arquitecturas de agentes autónomos (**REMI**) y resiliencia de sistemas.
 - 🏗️ **Repositorios:** 29 (públicos y privados).
-- 💻 **Commits:** 118+ (con control de versiones y entregas continuas).
+- 💻 **Actividad verificada:** 467+ contribuciones en el último año (desarrollo continuo, PRs e *issues* activos).
 - 🔍 **Enfoque:** Análisis de vulnerabilidades, patrones de deserialización, trazabilidad SBOM / CycloneDX y resiliencia de sistemas autónomos.
 - 🛡️ **Stack:** Python, Linux, MongoDB, SQLite, Docker, flujos RAG / MCP y arquitecturas *local-first*.
 
