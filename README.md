@@ -23,7 +23,7 @@ Auditor de seguridad e investigador enfocado en **resiliencia de sistemas autón
 No dependo del ruido; mi trabajo es verificable.
 
 [![LARP Check Verified](https://img.shields.io/badge/LARP%20Check-Verified%20Profile-brightgreen)](https://larpcheck.live/?user=Jramone3)
-[![Human Passport](https://img.shields.io/badge/Human%20Passport-Score%20Verified-blue)](https://app.passport.xyz)
+- **Human Passport ([Verificación de Humanidad](https://app.passport.xyz)):** Puntaje único de **39.4** (por encima del umbral requerido), con sellos activos en *Government ID* (+16), *Binance KYC* (+10), *Biometrics* (+6), *GitHub* (+3.8/6), *Phone Verification* (+1.5), *LinkedIn* (+1.5) y *Google* (+0.5).
 
 > **"La seguridad no es una característica; es un requisito fundamental."**
 
